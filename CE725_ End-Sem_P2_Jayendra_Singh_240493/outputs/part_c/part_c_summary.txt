@@ -1,0 +1,4 @@
+Part (c): det-ratio sweep for ARX model orders 4 to 103 (ARX.pdf slide 13)
+
+Min residual   det(Sigma_eps)/det(Sigma_Y) = 0.000402925883 at order 103
+Min prediction det(Sigma_eps)/det(Sigma_Y) = 0.002227977559 at order 53

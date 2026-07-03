@@ -1,0 +1,13 @@
+Part (d): Recursive order-6 MIMO ARX identification
+
+Initial model estimated from samples 1:100 (1 second)
+Recursive updates applied for samples 101:1000
+Stored updates: 901
+
+Initial beta0 = [-0.067358891 0.11673738;-0.24257695 7.6605545]
+Final beta0   = [0.051294258 0.0033131787;-0.18055852 7.7858893]
+
+Initial alpha1 = [-0.71984558 0.05291876;0.068600005 -0.074320882]
+Final alpha1   = [-0.75253689 -0.019284016;-0.17095556 -0.44254627]
+
+Final recursive vs batch (samples 7:1000) max abs diff = 5.906e-14

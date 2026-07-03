@@ -1,0 +1,4 @@
+Part (b): AIC/BIC sweep for ARX model orders 4 to 103
+
+Minimum BIC order = 33
+Minimum BIC value = 2.771513480162
